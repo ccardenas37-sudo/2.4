@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventario y Ventas</title>
+</head>
+<body>
+    <body>
+    <div class="panel">
+        <h2>Venta de Producto</h2>
+        <input id="nombre" placeholder="Nombre">
+        <input id="cantidad" type="number" placeholder="Cantidad">
+        <input id="precio" type="number" placeholder="Precio">
+        <input id="imagen" placeholder="URL Imagen">
+        <button onclick="agregarProducto()">Agregar al Inventario</button>
+    </div>
+
+    <div class="panel">
+        <h2>Inventario</h2>
+        <ul id="lista"></ul>
+        <button onclick="imprimir()">Imprimir Reporte</button>
+    </div>
+
+    <div class="panel" id="ticket-area">
+        <h2>Carrito de Ventas</h2>
+        <ul id="listaCarrito"></ul>
+        <hr>
+        <h3>Total: $<span id="totalVenta">0.00</h3>
+        <button onclick="vender()">Finalizar Venta (Vender)</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
